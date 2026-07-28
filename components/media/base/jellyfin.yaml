@@ -21,6 +21,8 @@ spec:
   chartRef:
     kind: OCIRepository
     name: jellyfin
+  driftDetection:
+    mode: enabled
   values:
     httpRoute:
       enabled: true
